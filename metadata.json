@@ -1,0 +1,6 @@
+{
+  "name": "Santo Barril — Cardápio e Pré-Mensagem WhatsApp",
+  "description": "Monte seu pedido do Cardápio do Dia com tamanho, endereço completo, pagamento e envie a pré-mensagem pronta no WhatsApp sem demora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
